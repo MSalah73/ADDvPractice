@@ -1,8 +1,23 @@
 # serialalu_uvm
 
-Guided version of Mock. Complete all seven linked questions before running make verilator. The package include and test drain are provided. Run make check as soon as the RTL is ready. Use the cycle and report tables in ../Mock/QUESTIONS.md.
+Guided version of Mock. Complete all eight linked questions before running make verilator. The package include and test drain are provided. Run make check as soon as the RTL is ready. Use the cycle and report tables in ../Mock/QUESTIONS.md.
 
 For each question award 6 points for implementation, 2 for the requested trace or test, and 2 for explaining the result. Save your changed code and evidence.
+
+## The four exam tasks in order
+
+| Task | Work | Guided questions |
+|---|---|---|
+| 1 | Fix the string-to-interface error | Q60 below |
+| 2 | Finish in five clocks and update the testbench | Q20–Q22 |
+| 3 | Move coverage from the input monitor into a connected subscriber | Q23–Q24 |
+| 4 | Print injected operands, expected sum and observed sum in decimal using uvm_info | Q25–Q26 |
+
+## Q60 · Repair the interface registration
+
+Edit [serialalu_tb_top.sv](serialalu_tb_top.sv) at Q60a. The top stores a string. Trace what the driver and both monitors request during build_phase. Replace the faulty registration so all three receive the same interface instance. Preserve the scope and resource name. Explain which arguments must remain strings.
+
+The other guided files contain unfinished blocks, so this folder can fail compilation until you complete them. To reproduce the original error immediately, run `make veri` in ../Mock, which has the same fault and no blanks. After completing this folder, run `make veri` and verify 15 comparisons with no NO_VIF error. Use `make surfer` for the waveform.
 
 ## Q20 · Finish in five clocks
 

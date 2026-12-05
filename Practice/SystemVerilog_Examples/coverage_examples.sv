@@ -1,4 +1,5 @@
 module coverage_examples;
+initial begin $dumpfile("waves.vcd"); $dumpvars(0,coverage_examples); end
 	typedef enum logic [1:0] {
 		CMD_READ,
 		CMD_WRITE,

@@ -2,7 +2,7 @@
 
 Allow 35–50 minutes. Use the numbered blanks below and the subfolder sheets linked in the main index.
 
-1. **Implementation (60 points).** Complete pair.sv and gaps.sv. Decode one generated pair by hand. Supply it to the subscriber with zero, one and three unrelated instructions between producer and consumer. Use a supporting simulator or trace write calls by hand. Compare the supplied architectural traces.
+1. **Implementation (60 points).** Complete pair.sv and gaps.sv. Decode one generated pair by hand. Supply it to the subscriber with zero, one and three unrelated instructions between producer and consumer. Trace write calls by hand. Compare the supplied architectural traces.
 2. **Report (25 points).** List the destination, consumer source and gap for each case. Show one deliberate trace mismatch. Explain what code coverage would miss.
 3. **Evidence (15 points).** Save your edits and one annotated trace, waveform or log. Identify any assumptions.
 
@@ -42,7 +42,7 @@ Constrain three distinct nonzero registers. Encode ADD d,s,t followed by AND t,d
 
 
 ```sh
-vcs -sverilog pair.sv -R
+make pair
 ```
 
 ## Q39 · Sample dependency coverage

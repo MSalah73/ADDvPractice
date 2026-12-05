@@ -30,4 +30,5 @@ class wire_test extends uvm_test;
  phase.drop_objection(this);
  endtask
 endclass
-module wiring; initial run_test("wire_test"); endmodule
+module wiring;
+initial begin $dumpfile("waves.vcd"); $dumpvars(0,wiring); end initial run_test("wire_test"); endmodule

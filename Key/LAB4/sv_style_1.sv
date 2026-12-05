@@ -112,6 +112,7 @@ endclass
 //Testbench
 /////////////////////
 module testbench;
+initial begin $dumpfile("waves.vcd"); $dumpvars(0,testbench); end
 
     logic [7:0] a;
     logic [7:0] b;

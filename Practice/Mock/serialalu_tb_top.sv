@@ -23,8 +23,8 @@ module serialalu_tb_top;
 		// Make the virtual interface available to the UVM driver and monitors.
 		//Registers the Interface in the configuration block so that other
 		//blocks can use it
-		uvm_resource_db#(virtual serialalu_if)::set
-			(.scope("ifs"), .name("serialalu_if"), .val(vif));
+		uvm_resource_db#(string)::set
+			(.scope("ifs"), .name("serialalu_if"), .val("vif"));
 		uvm_config_db#(int)::set(null, "*", "recording_detail", UVM_FULL);
 
 		//Executes the test

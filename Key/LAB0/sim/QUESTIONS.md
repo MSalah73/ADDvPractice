@@ -1,19 +1,3 @@
-# LAB0/sim
+# Q01 · Check the slice
 
-Work in this directory. Use the parent lab instructions for context.
-
-For each question award 6 points for implementation, 2 for the requested trace or test, and 2 for explaining the result. Save your changed code and evidence.
-
-## Q01 · Compile for Verdi
-
-Edit [Makefile](Makefile). Find Q01a.
-
-Restore the recipe that builds both sources with debug access and the Verdi database. Keep the log and recipe tab.
-
-**Show your work**  Run make -n compile_verdi. Which output holds hierarchy and which holds signal changes?
-
-
-```sh
-make compile_verdi && make sim && make waves_verdi
-```
-
+At Q01a in Makefile, add a lint target depending on check-veri. Use the shared RUN and VERILATOR variables, timing support and both parent slice files. Select tb_dsp_slice. Run make lint, then make veri and make surfer. Explain why lint alone produces no waveform.

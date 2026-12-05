@@ -2,9 +2,9 @@
 
 Allow 50 minutes. This recreates the tasks in the photographs using a deliberately introduced testbench fault. The exact faulty exam files were unavailable. Work here without looking at the guided folder.
 
-Run `make verilator` first. Save one mismatch. Use `make surfer` after simulation. Keep the existing Makefile and avoid cleaning between edits.
+Run `make verilator` first. Save the first interface lookup error. Use `make surfer` after simulation. Keep the existing Makefile and avoid cleaning between edits.
 
-1. **Debug the original testbench (20 points).** Assume the original six-clock DUT is correct. Locate the source of the mismatches and fix the testbench alone. Show one failing operand pair before and after. Keep all comparisons enabled.
+1. **Repair the interface connection (20 points).** The DUT is correct. Diagnose why the driver cannot retrieve its interface. Fix the testbench and show the error before the change and 15 successful comparisons afterward. Leave the original six-cycle timing intact for this step.
 2. **Remove one clock (30 points).** Accept two unsigned two-bit inputs MSB first over two clocks. Return their full sum MSB first over the next three clocks. Pulse en_o only on the first output bit. Allow a new pair immediately after the final bit. Update the driver and verify the last bit survives. Run `make check` for all 16 pairs and `make verilator` for the UVM path.
 3. **Move functional coverage (20 points).** Remove the monitor’s covergroup and sampling. Implement a separate subscriber for the two operands and their cross. Construct it, include it in package order and connect it without breaking checking. Show its topology and explain the sampling event.
 4. **Add diagnostics (15 points).** Use uvm_info to print injected operands, expected sum and observed sum in decimal. Show all 15 comparisons and zero errors. Explain how you know the last item was checked.

@@ -14,6 +14,6 @@ Drive a selected write of 0xCAFE to word 9, then read the same address. Respect 
 
 
 ```sh
-iverilog -g2012 -o ram access.sv SRAM_32x64_1rw.v && vvp ram
+make sram
 ```
 

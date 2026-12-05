@@ -4,7 +4,7 @@ Use the completed files for the code. These results help diagnose alternatives.
 
 | Topic | Expected observation |
 |---|---|
-| Tools | The hierarchy database uses -kdb. FSDB captures signal changes. The mapped library is gscl45nm.db. Negative slack violates timing. The conditional product suggests a multiplier and mux. The cleared register has synchronous clear. Actual metrics depend on the run. |
+| Tools | Lint checks source. Simulation generates waves.vcd. Surfer displays it. |
 | FIFO | At depth 16, binary 16 becomes Gray 11000. The blocked write holds position. The alternating selection gives even, idle, idle, odd. The wrapped difference 2−22 modulo 32 is 12. |
 | MIPS | Branch target 0x1c. Store 0xfc selects word 63 with write low. The SRAM captures controls at rising edges and accesses memory at falling edges. A constant clock cannot perform that protocol. M wins simultaneous matches. Before edge four there are two retirements. |
 | Matrix | Column two packs C32,C22,C12,C02 high to low. Lane three needs three delays on the boundary path. Row 6 column 1 selects quadrant 2. The partial sum is 280. An 8×8 product uses 512 scalar multiplications. |

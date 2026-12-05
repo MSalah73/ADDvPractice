@@ -63,11 +63,11 @@ end
 
 initial begin
 clr=1;
-#5 clr=0;
+enable=1; #15 clr=0;
 end
 
 initial begin
-#30 coeffmux <= 0; coefsela <= 3'b001; coefselb <= 3'b011; func= 2'b00; loadconst = 0; accumulate = 0; negate = 0 ; sub = 0 ;  scanin=0; chainin =0; ay= 19'h01 ; az= 18'h02; ax = 18'h03; by = 19'h04; bz = 18'h05; bx = 18'h06; muxsel = 8'hFF; constant= 74'h111234567812345678;
+#40 coeffmux <= 0; coefsela <= 3'b001; coefselb <= 3'b011; func= 2'b00; loadconst = 0; accumulate = 0; negate = 0 ; sub = 0 ;  scanin=0; chainin =0; ay= 19'h01 ; az= 18'h02; ax = 18'h03; by = 19'h04; bz = 18'h05; bx = 18'h06; muxsel = 8'hFF; constant= 74'h111234567812345678;
 #20 coeffmux <= 1; coefsela <= 3'b111; coefselb <= 3'b010; func= 2'b11; loadconst = 0; accumulate = 0; negate = 0 ; sub = 0 ;  scanin=0; chainin =0; ay= 19'h01 ; az= 18'h02; ax = 18'h03; by = 19'h04; bz = 18'h05; bx = 18'h06; muxsel = 8'hFF; constant= 74'h111234567812345678;
 
 #20 coeffmux <= 0; coefsela <= 3'b001; coefselb <= 3'b011; func= 2'b00; loadconst = 0; accumulate = 0; negate = 1 ; sub = 0 ;  scanin=0; chainin =0; ay= 19'h01 ; az= 18'h02; ax = 18'h03; by = 19'h04; bz = 18'h05; bx = 18'h06; muxsel = 8'hFF; constant= 74'h111234567812345678;

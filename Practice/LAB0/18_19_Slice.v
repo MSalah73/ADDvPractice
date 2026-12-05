@@ -4,14 +4,14 @@ input mode;
 input dir;
 input [18 : 0] a;
 input [17 : 0] b;
-input [18 : 0] c;
+output [18 : 0] c;
 assign c = mode ? ( dir ? a-b: a+b) : a ;
 endmodule
 
 module multiplier(a,b,c);
 input [18 : 0] a;
 input [17 : 0] b;
-input [36 : 0] c;
+output [36 : 0] c;
 assign c = a*b;
 endmodule
 
@@ -19,7 +19,7 @@ module multiplier_1(en, a,b,c);
 input en;
 input [ 18 : 0] a;
 input [17 : 0] b;
-input [36 : 0] c;
+output [36 : 0] c;
 assign c = en ? a*b : a;
 endmodule
 
@@ -27,7 +27,7 @@ module adder_subtractor(sub,a,b,c);
 input sub;
 input [36 : 0] a;
 input [36 : 0] b;
-input [37 : 0] c;
+output [37 : 0] c;
 assign c = sub ? a-b: a+b;
 endmodule
 

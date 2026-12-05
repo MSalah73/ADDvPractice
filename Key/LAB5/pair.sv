@@ -9,6 +9,7 @@ $display("%08h %08h",x,y);
 endfunction
 endclass
 module pair_tb;
+initial begin $dumpfile("waves.vcd"); $dumpvars(0,pair_tb); end
 initial begin pair_item p=new;
 if(!p.randomize()) $fatal(1,"randomization");
 p.emit(); $finish; end

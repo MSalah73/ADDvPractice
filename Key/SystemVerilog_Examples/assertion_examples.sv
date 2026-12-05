@@ -1,4 +1,5 @@
 module assertion_examples;
+initial begin $dumpfile("waves.vcd"); $dumpvars(0,assertion_examples); end
 	logic clk = 1'b0;
 	logic reset_n = 1'b0;
 	logic req = 1'b0;

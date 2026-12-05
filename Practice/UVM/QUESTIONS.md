@@ -26,6 +26,6 @@ Build a publisher and a subscriber using the factory. Connect the integer analys
 
 
 ```sh
-verilator --binary --timing -Wno-fatal +define+UVM_NO_DPI uvm_pkg_all_v2020_3_1_nodpi.svh wiring.sv --top-module wiring && ./obj_dir/Vwiring
+make wiring
 ```
 

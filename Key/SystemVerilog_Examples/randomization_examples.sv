@@ -31,6 +31,7 @@ class packet;
 endclass
 
 module randomization_examples;
+initial begin $dumpfile("waves.vcd"); $dumpvars(0,randomization_examples); end
 	packet pkt;
 
 	initial begin

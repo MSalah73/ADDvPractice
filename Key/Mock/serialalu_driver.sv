@@ -11,8 +11,9 @@ class serialalu_driver extends uvm_driver#(serialalu_transaction);
 	function void build_phase(uvm_phase phase);
 		super.build_phase(phase);
 
-		void'(uvm_resource_db#(virtual serialalu_if)::read_by_name
-			(.scope("ifs"), .name("serialalu_if"), .val(vif)));
+		if (!uvm_resource_db#(virtual serialalu_if)::read_by_name
+			(.scope("ifs"), .name("serialalu_if"), .val(vif)))
+			`uvm_fatal("NO_VIF", "Driver could not retrieve serialalu_if from scope ifs")
 	endfunction: build_phase
 
 	task run_phase(uvm_phase phase);

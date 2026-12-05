@@ -1,4 +1,5 @@
 module practice_tb;
+initial begin $dumpfile("waves.vcd"); $dumpvars(0,practice_tb); end
 initial #10000 $fatal(1,"timeout");
 bit clk,rst_n,done; wire ready,start; wire[7:0] rd,stride; int starts;
 master bus(clk,ready,rd);

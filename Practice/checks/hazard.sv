@@ -1,4 +1,5 @@
 module practice_tb;
+initial begin $dumpfile("waves.vcd"); $dumpvars(0,practice_tb); end
 initial #10000 $fatal(1,"timeout");
 bit [4:0] r,s,d,e,l,m,w; bit mul,load,wm,ww; wire stall; wire[1:0] f;
 hazard dut(r,s,d,e,l,m,w,mul,load,wm,ww,stall,f);

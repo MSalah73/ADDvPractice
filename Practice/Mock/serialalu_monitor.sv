@@ -153,6 +153,6 @@ class serialalu_input_monitor extends uvm_monitor;
 
 	virtual function void predictor();
 		expected_transaction.result =
-			expected_transaction.operand_a ^ expected_transaction.operand_b;
+			expected_transaction.operand_a + expected_transaction.operand_b;
 	endfunction: predictor
 endclass: serialalu_input_monitor

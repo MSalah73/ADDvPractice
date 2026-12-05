@@ -1,4 +1,5 @@
 module practice_tb;
+initial begin $dumpfile("waves.vcd"); $dumpvars(0,practice_tb); end
 initial #10000 $fatal(1,"timeout");
 bit wc,rc,wn,rn,wi,ri; logic [7:0] wd; wire [7:0] rd; wire full,empty;
 fifo1 dut(rd,full,empty,wd,wi,wc,wn,ri,rc,rn);

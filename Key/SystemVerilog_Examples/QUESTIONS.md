@@ -12,7 +12,7 @@ Allow 35–50 minutes. Use the numbered blanks below and the subfolder sheets li
 
 # SystemVerilog_Examples
 
-Run each Makefile target separately. Randomization needs a solver such as Z3. Simulator support for ranged delays and functional coverage varies. Check warnings and use a full SVA/coverage simulator if needed.
+Run each Makefile target separately. Randomization needs a solver such as Z3. Simulator support for ranged delays and functional coverage varies. Check warnings and trace unsupported features by hand.
 
 For each question award 6 points for implementation, 2 for the requested trace or test, and 2 for explaining the result. Save your changed code and evidence.
 

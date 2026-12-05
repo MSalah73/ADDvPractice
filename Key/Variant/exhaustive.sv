@@ -1,4 +1,5 @@
 module exhaustive;
+initial begin $dumpfile("waves.vcd"); $dumpvars(0,exhaustive); end
 bit clk,rst,en,a,b; wire mark,y;
 serialalu dut(clk,rst,en,a,b,mark,y);
 always #5 clk=~clk;

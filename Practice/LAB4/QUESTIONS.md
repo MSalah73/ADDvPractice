@@ -34,7 +34,7 @@ Import add with two int inputs. Call it after driving inputs.
 
 
 ```sh
-verilator --binary --timing -Wno-fatal --top-module testbench dpi_1.sv dpi.c && ./obj_dir/Vtestbench
+make dpi_1
 ```
 
 ## Q29 · Check a registered result
@@ -47,7 +47,7 @@ Import add with two int inputs. In sum_checker predict on the rising edge and co
 
 
 ```sh
-verilator --binary --timing -Wno-fatal --top-module testbench dpi_2.sv dpi.c && ./obj_dir/Vtestbench
+make dpi_2
 ```
 
 ## Q30 · Virtual interface
@@ -60,7 +60,7 @@ Sample both operands, predict the wrapped byte and sample the registered result 
 
 
 ```sh
-vcs -full64 -sverilog sv_style_1.sv -R
+make sv_style_1
 ```
 
 ## Q31 · Direct callback
@@ -73,7 +73,7 @@ Allocate a fresh transaction, capture operands and registered output, then send 
 
 
 ```sh
-vcs -full64 -sverilog sv_style_2.sv -R
+make sv_style_2
 ```
 
 ## Q32 · Queue ordering
@@ -86,7 +86,7 @@ Enqueue each observation. Wait for data and remove the oldest transaction. Compl
 
 
 ```sh
-vcs -full64 -sverilog sv_style_3.sv -R
+make sv_style_3
 ```
 
 ## Q33 · Blocking mailbox
@@ -99,7 +99,7 @@ Connect both components to one typed mailbox. Send, receive and predict the low 
 
 
 ```sh
-vcs -full64 -sverilog sv_style_4.sv -R
+make sv_style_4
 ```
 
 ## Q34 · Verify independent clocks
