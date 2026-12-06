@@ -91,6 +91,8 @@ end
 
 initial begin
 	// TODO Q02a — Record waveforms
+    $dumpfile("waves.vcd");
+    $dumpvars(0, tb_dsp_slice);
 end
 
 endmodule

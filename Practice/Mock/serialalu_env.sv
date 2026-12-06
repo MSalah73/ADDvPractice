@@ -4,6 +4,7 @@ class serialalu_env extends uvm_env;
 
 	serialalu_agent agent;
 	serialalu_scoreboard scoreboard;
+	serialalu_coverage coverage;
 
 	function new(string name, uvm_component parent);
 		super.new(name, parent);
@@ -13,11 +14,13 @@ class serialalu_env extends uvm_env;
 		super.build_phase(phase);
 		agent = serialalu_agent::type_id::create(.name("agent"), .parent(this));
 		scoreboard = serialalu_scoreboard::type_id::create(.name("scoreboard"), .parent(this));
+		coverage = serialalu_coverage::type_id::create(.name("coverage"), .parent(this));
 	endfunction: build_phase
 
 	function void connect_phase(uvm_phase phase);
 		super.connect_phase(phase);
 		agent.expected_ap.connect(scoreboard.expected_export);
 		agent.observed_ap.connect(scoreboard.observed_export);
+		agent.expected_ap.connect(coverage.analysis_export);
 	endfunction: connect_phase
 endclass: serialalu_env

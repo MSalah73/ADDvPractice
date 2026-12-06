@@ -62,9 +62,8 @@ module serialalu(
 					if (cycle_count + 1 == 4)
 						en_o <= 1'b0;
 
-					if (cycle_count + 1 == 6) begin
+					if (cycle_count + 1 == 5) begin
 						cycle_count <= 0;
-						out <= 1'b0;
 						state <= STATE_IDLE;
 					end
 				end
